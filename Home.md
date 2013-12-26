@@ -1,5 +1,3 @@
-Welcome to the LibLOL wiki.
-
 ### What Is LibLOL?
 LibLOL is an overlay for LibGDX, which makes it easy to create simple 2d platform games.  Our philosophy is to use LibGDX as lightly as possible, and do as much in Box2d as we can.  This makes for a simple, declarative interface that should, ultimately, be easy to port to other platforms.
 
