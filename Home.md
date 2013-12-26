@@ -6,4 +6,10 @@ There are two main types of users of LibLOL.  The first is game designers with l
 
 The second type of user is the game designer who knows how to write Java code, but who may not be familiar with game programming, smartphone programming, or LibGDX.  For this programmer, LibLOL makes it easy to explore the _how_ and _why_ of game programming.  All of the code in LibLOL is visible and can be modified, which means that experienced programmers can rip out our code and replace it to suit their needs.
 
+
+***
+Use the links below to start exploring code to learn how to use LibLOL
+* [Basic Features](Basic Features) introduces some of the basic features of LibLOL, in the context of a tilt/maze game
+
+***
 LibLOL is based on a previous project, ALE, available from Google Code.  ALE is no longer under active development.
