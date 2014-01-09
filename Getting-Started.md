@@ -32,18 +32,16 @@ This will get the code, but your code will not be available to eclipse yet.  We 
 
 ### Step 4: Rename your project files
 The code that you checked out will not have the right name.  We need to fix that.  From a "git bash" prompt, type the following:
-
+<pre>
    cd
-   cd workspace
-   cd doggame
-   sh rename.sh 
-
+   cd workspace/doggame
+   sh rename.sh
+</pre>
 You will be prompted for the name of your game, and your package name.  A lot of text will flash by, ending with "Done".  At this point, you have an updated version of the game that is configured just for you.
 
 ### Step 5: Import your projects into Eclipse
 Now it's time to open eclipse and import your code.  
-1. Start up eclipse, and choose File/Import.  
-2. In the window that pops up, choose General/Existing Projects into Workspace, and click Next.
+1. Start up eclipse, and choose File/Import
+2. In the window that pops up, choose General/Existing Projects into Workspace, and click Next
 3. Click "Browse" next to "Select root directory", choose your workspace folder, and click "OK"
 4. Click "Finish"
-
