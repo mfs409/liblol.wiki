@@ -1,4 +1,4 @@
-# Follow these steps to get started using LibLOL
+Follow these steps to get started using LibLOL
 
 ### Step 0: Prerequisites
 To use LibLOL, you will need the following software installed:
