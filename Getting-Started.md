@@ -17,9 +17,9 @@ Throughout this tutorial, we will assume that you already have eclipse installed
 In the list of folders that appears, you should see "workspace".
 
 ### Step 2: Decide on a name for your game
-In this example, we'll use the game name "doggame".  However, this isn't enough.  You should imagine that you're going to make lots of games eventually, and that your games will all be marketed through the same website that you manage.  For this example, we'll assume that the website is `www.petgames.com`.
+In this example, we'll use the game name `doggame`.  However, this isn't enough.  You should imagine that you're going to make lots of games eventually, and that your games will all be marketed through the same website that you manage.  For this example, we'll assume that the website is `www.petgames.com`.
 
-With these names, our game is going to end up using the package name com.petgames.doggame.
+With these names, our game is going to end up using the package name `com.petgames.doggame`.
 
 ### Step 3: Get the LibLOL code
 Start a "git bash" prompt, and type the following:
@@ -38,7 +38,7 @@ The code that you checked out will not have the right name.  We need to fix that
    cd doggame
    sh rename.sh 
 
-You will be prompted for the name of your game, and your package name.  A lot of text will flash by, after which you'll have an updated version of the game that is configured just for you.
+You will be prompted for the name of your game, and your package name.  A lot of text will flash by, ending with "Done".  At this point, you have an updated version of the game that is configured just for you.
 
 ### Step 5: Import your projects into Eclipse
 Now it's time to open eclipse and import your code.  
