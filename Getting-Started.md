@@ -41,7 +41,7 @@ You will be prompted for the name of your game, and your package name.  A lot of
 
 ### Step 5: Import your projects into Eclipse
 Now it's time to open eclipse and import your code.  
-1. Start up eclipse, and choose File/Import
-2. In the window that pops up, choose General/Existing Projects into Workspace, and click Next
-3. Click "Browse" next to "Select root directory", choose your workspace folder, and click "OK"
-4. Click "Finish"
+* Start up eclipse, and choose File/Import
+* In the window that pops up, choose General/Existing Projects into Workspace, and click Next
+* Click "Browse" next to "Select root directory", choose your workspace folder, and click "OK"
+* Click "Finish"
