@@ -39,6 +39,11 @@ The code that you checked out will not have the right name.  We need to fix that
 </pre>
 You will be prompted for the name of your game, and your package name.  A lot of text will flash by, ending with "Done".  At this point, you have an updated version of the game that is configured just for you.
 
+Note that your repository is still connected to the github liblol repository.  To disconnect it, type:
+<pre>
+   git remote rm origin
+</pre>
+
 ### Step 5: Import your projects into Eclipse
 Now it's time to open eclipse and import your code.  
 * Start up eclipse, and choose File/Import
