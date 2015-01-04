@@ -11,3 +11,6 @@ The best way to learn about LibLOL is to open the MyLolGame.java file, and start
 
 ### History of LibLOL
 LibLOL is based on a previous project, ALE, available from Google Code.  ALE is no longer under active development.  More than 250 students have used LibLOL.  Teams of 3-4 students, with no programming experience, have been able to make games in under 15 hours using LibLOL.
+
+### Prerequisites
+As of January 4, 2014, liblol is configured to work with Android Studio, not Eclipse.  You should be able to import build.gradle to create a project in Android Studio.
