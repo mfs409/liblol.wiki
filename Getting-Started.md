@@ -1,3 +1,5 @@
+# WARNING: These steps are out of date now that we've switched to Android Studio.  We'll update them soon!
+
 Follow these steps to get started using LibLOL
 
 ### Step 0: Prerequisites
